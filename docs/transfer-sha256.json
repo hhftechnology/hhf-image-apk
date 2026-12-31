@@ -1,0 +1,22 @@
+{
+  "central_commit": "45ffe4bd6dfc936a036b34fe0e9000c7ac07bd73",
+  "staged_recipe_metadata_sha256": "3c871951ea496a36cb0e0069ae2b4bca6771efe3126d7b971528fb9116fcd4ca",
+  "recipe_payload_sha256": {
+    "Dockerfile": "6a0322f8ca432d188c0c8b3c856f4162133c974cf506113b362de36e2601b714",
+    "docs/package-provenance.json": "472ce960b7d1ddb05a22bbefdb0643bba20a40f971d9e7f46cc495a4470898be",
+    "tests/smoke.sh": "1fc63669b126fa6f1bb2be6ae893a23a940c7b115f755d36c8585f2fd4fae077"
+  },
+  "copied_payload_sha256": {
+    "Dockerfile": "6a0322f8ca432d188c0c8b3c856f4162133c974cf506113b362de36e2601b714",
+    "NOTICE.md": "837fad5f3ff507f8ebe5967adc6daa8cbf878e3e6530d579e2f5e18b25fd0ffa",
+    "PROVENANCE.md": "5c0d71e68a33b35de1cd30697f949fa5f150b557add2fb77f4a08bff5d25732e",
+    "recipe.json": "4aee2e0eac9ccb1a01b742e1eb2fdb40fbc9f9324140b01c633c766682dc9e72",
+    "docs/package-provenance.json": "472ce960b7d1ddb05a22bbefdb0643bba20a40f971d9e7f46cc495a4470898be",
+    "tests/smoke.sh": "1fc63669b126fa6f1bb2be6ae893a23a940c7b115f755d36c8585f2fd4fae077"
+  },
+  "omitted_source_only": [],
+  "normalized": [
+    "recipe.json CRLF to LF"
+  ],
+  "publishable": false
+}
