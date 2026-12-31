@@ -8,7 +8,7 @@ Rootless offline Alpine APK package database inspection utility\.
 **Source recipe only. No published HHF image is claimed by this documentation.**
 
 Test results below apply only to the reviewed recipe commit, not to a later build or release.
-Reviewed recipe: [`8eb8390a2b0dd1ba25573d31d5bce68858b68b73`](https://github.com/hhftechnology/hhf-image-apk/tree/8eb8390a2b0dd1ba25573d31d5bce68858b68b73).
+Reviewed recipe: [`8c6fc2476439d7d5158724d16b257019fb6ae065`](https://github.com/hhftechnology/hhf-image-apk/tree/8c6fc2476439d7d5158724d16b257019fb6ae065).
 
 ## Provenance and license
 
@@ -30,7 +30,7 @@ Reviewed recipe: [`8eb8390a2b0dd1ba25573d31d5bce68858b68b73`](https://github.com
 Use a native machine matching the selected platform. Keep this documentation checkout (including any generated Compose file) and create a separate worktree at the exact reviewed recipe commit. These commands build/test a local candidate; they do not publish it.
 
 ```sh
-git worktree add --detach ../hhf-image-apk-reviewed 8eb8390a2b0dd1ba25573d31d5bce68858b68b73
+git worktree add --detach ../hhf-image-apk-reviewed 8c6fc2476439d7d5158724d16b257019fb6ae065
 ```
 
 **default:**
@@ -46,7 +46,9 @@ git worktree add --detach ../hhf-image-apk-reviewed 8eb8390a2b0dd1ba25573d31d5bc
 ## Verification evidence
 
 - **PASS** — Staged native AMD64 runtime scope: Staged AMD64 actual container verified package database read and mutation refusal under read\-only root, network none, UID/GID 1000, and dropped capabilities\.
-- **PENDING** — Hosted exact native runtime and vulnerability gate: No hosted evidence yet; release held until all licensing, security, signing, registry, native proof and publication authorization gates clear\.
+- **PASS** — [Hosted native AMD64 and ARM64 runtime acceptance](https://github.com/hhftechnology/hhf-image-apk/actions/runs/52944382784): Exact source recipe 8c6fc2476439d7d5158724d16b257019fb6ae065: Native AMD64 and ARM64 real rootless offline package database read and mutation refusal, UID/GID 1000, read\-only root and no network\.
+- **HOLD** — [Hosted exact\-image SBOM and strict vulnerability gate](https://github.com/hhftechnology/hhf-image-apk/actions/runs/52944382784): 14 High, 6 Medium, 16 SBOM packages per architecture; 5 unique High CVEs, no Critical or ignored\. Strict scanner exit 2\. BusyBox stable fixes r10/r12/r13 exist; BusyBox CVE\-2026\-157324 and OpenSSL CVE\-2026\-120664 have no stable fix entry\. Recheck exact signed patched candidates\.
+- **HOLD** — Release approval and redistribution: Native AMD64 and ARM64 offline rootless package database read/mutation refusal passed; strict scan refused 14 High each \(5 unique\)\. Three Alpine BusyBox stable fixes need reviewed immutable pins; two remaining CVEs have no stable fix entry\. Source/notice and release gates remain held\.
 
 ## Runtime interface
 
